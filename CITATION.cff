@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the code or numerical results."
+title: "Gap circulation certification for planar incompressible flow"
+type: software
+authors:
+  - family-names: Hamam
+    given-names: Habib
+version: "1.0.0"
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/hamamh66/gap-circulation-certification"
